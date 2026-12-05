@@ -40,9 +40,9 @@ Workflow: `Code Quality` (`.github/workflows/quality.yml`)
 
 | Етап | Expected | Actual | Workflow Run (URL) |
 |---|---|---|---|
-| Початковий запуск (`Configure ESLint and GitHub Actions`) | Success | Success | [1] |
-| Контрольоване порушення (`Introduce lint violation for CI demonstration`) | Failure | Failure | [2] |
-| Після виправлення (`Fix lint violation`) | Success | Success | [3] |
+| Початковий запуск (`Configure ESLint and GitHub Actions`) | Success | Success | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47541719006 |
+| Контрольоване порушення (`Introduce lint violation for CI demonstration`) | Failure | Failure | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47542487297 |
+| Після виправлення (`Fix lint violation`) | Success | Success | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47542626476 |
 
 ## Аналіз невдалого запуску
 - **Step, що завершився невдало:** `Run ESLint` (`npm run lint`)
@@ -52,7 +52,7 @@ Workflow: `Code Quality` (`.github/workflows/quality.yml`)
 - **Спосіб виправлення:** Видалено рядок `const unusedValue = 100;` із `src/order-utils.js`, виконано локальну перевірку через `npm run lint` та `npm run test:ci`, після чого виправлення зафіксовано комітом і відправлено до гілки `lab7`.
 
 ## Pull Request
-- **Посилання:** [1]
+- **Посилання:** https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47541703305
 - **Результат Checks:** Усі перевірки `Code Quality` (`on: push` та `on: pull_request`) завершилися зі статусом `Success`, після чого гілку `lab7` успішно об'єднано з `main`.
 
 ## Висновок
