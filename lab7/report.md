@@ -42,7 +42,7 @@ Workflow: `Code Quality` (`.github/workflows/quality.yml`)
 |---|---|---|---|
 | Початковий запуск (`Configure ESLint and GitHub Actions`) | Success | Success | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47541719006 |
 | Контрольоване порушення (`Introduce lint violation for CI demonstration`) | Failure | Failure | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47542487297 |
-| Після виправлення (`Fix lint violation`) | Success | Success | [3] |
+| Після виправлення (`Fix lint violation`) | Success | Success | https://github.com/YarikCompany2/software-standardization-and-quality/actions/runs/47542626476 |
 
 ## Аналіз невдалого запуску
 - **Step, що завершився невдало:** `Run ESLint` (`npm run lint`)
