@@ -52,8 +52,8 @@ Workflow: `Code Quality` (`.github/workflows/quality.yml`)
 - **Спосіб виправлення:** Видалено рядок `const unusedValue = 100;` із `src/order-utils.js`, виконано локальну перевірку через `npm run lint` та `npm run test:ci`, після чого виправлення зафіксовано комітом і відправлено до гілки `lab7`.
 
 ## Pull Request
-- **Посилання:** [встав URL твого Pull Request `Complete Lab 7 - Code Quality and CI`]
-- **Результат Checks:** Усі перевірки `Code Quality` (`on: push` та `on: pull_request`) завершилися зі статусом `Success` (зелений статус), після чого гілку `lab7` успішно об'єднано з `main`.
+- **Посилання:** [1]
+- **Результат Checks:** Усі перевірки `Code Quality` (`on: push` та `on: pull_request`) завершилися зі статусом `Success`, після чого гілку `lab7` успішно об'єднано з `main`.
 
 ## Висновок
 У ході лабораторної роботи було налаштовано статичний аналіз JavaScript-коду за допомогою ESLint у директорії `lab7`, виявлено та усунуто порушення правил `no-unused-vars` і `no-undef` у модулі `src/order-utils.js` відповідно до вимог Test Basis, а також підтверджено коректність роботи функцій новими unit-тестами у Vitest. Налаштовано автоматизований CI-пайплайн `Code Quality` у GitHub Actions, перевірено його роботу на сценарії `Success -> Failure -> Success` та виконано безпечне злиття змін у гілку `main` через Pull Request після успішного проходження всіх перевірок.
